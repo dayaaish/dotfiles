@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "display": {
+    "separator": " ➜ "
+  },
+  "modules": [
+    "title",
+    {
+      "type": "custom",
+      "format": "┌── System ────────────────────────────────────────┐"
+    },
+    {
+      "type": "os",
+      "key": "│  系統    ",
+      "keyColor": "bright_cyan",
+      "format": "ウブントゥ (Ubuntu Linux)"
+    },
+    {
+      "type": "kernel",
+      "key": "│  中核    ",
+      "keyColor": "bright_cyan",
+      "format": "リナックス (WSL2 Kernel)"
+    },
+    {
+      "type": "uptime",
+      "key": "│  稼働    ",
+      "keyColor": "bright_cyan",
+      "format": "{2}時間 {3}分"
+    },
+    {
+      "type": "custom",
+      "format": "├── Software ──────────────────────────────────────┤"
+    },
+    {
+      "type": "shell",
+      "key": "│  外殻    ",
+      "keyColor": "bright_blue",
+      "format": "バッシュ ({1})"
+    },
+    {
+      "type": "terminal",
+      "key": "│  端末    ",
+      "keyColor": "bright_blue",
+      "format": "VS Code ({1})"
+    },
+    {
+      "type": "packages",
+      "key": "│  荷物    ",
+      "keyColor": "bright_blue",
+      "format": "{1} 個 (dpkg)"
+    },
+    {
+      "type": "custom",
+      "format": "├── Hardware ──────────────────────────────────────┤"
+    },
+    {
+      "type": "memory",
+      "key": "│  記憶    ",
+      "keyColor": "bright_magenta",
+      "format": "{1} / {2} ({3})"
+    },
+    {
+      "type": "custom",
+      "format": "└──────────────────────────────────────────────────┘"
+    },
+    "break",
+    "colors"
+  ]
+}
