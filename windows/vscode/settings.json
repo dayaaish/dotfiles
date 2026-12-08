@@ -1,0 +1,13 @@
+{
+  "editor.fontFamily": "'Courier Prime', 'CourierPrime Nerd Font', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.minimap.enabled": false,
+  "editor.linkedEditing": true,
+  "workbench.colorTheme": "Tokyo Night Dark",
+  "window.menuBarVisibility": "compact",
+  "workbench.productIconTheme": "fluent-icons",
+  "terminal.integrated.enableMultiLinePasteWarning": "never",
+}
